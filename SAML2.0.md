@@ -17,4 +17,7 @@ SAML2.0 规范定义了一套标准的xml(xsd)
 其内容包含了断言，条件，授权等等   
 xml作为数据载体，可使用各种技术进行封装(package)  
 数据传递可使用任何技术http,https,webservice   
-个人认为关键是
+
+
+传递标准网站：  
+https://docs.aws.amazon.com/zh_cn/IAM/latest/UserGuide/id_roles_providers_saml.html  
