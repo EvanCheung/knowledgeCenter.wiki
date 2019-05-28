@@ -19,5 +19,5 @@ xml作为数据载体，可使用各种技术进行封装(package)
 数据传递可使用任何技术http,https,webservice   
 
 
-传递标准网站：  
+传递标准网站样例：  
 https://docs.aws.amazon.com/zh_cn/IAM/latest/UserGuide/id_roles_providers_saml.html  
