@@ -6,3 +6,8 @@ SAML2.0 主要包括身份认证，资源授权
 * 认证声明：声明用户是否已经认证，通常用于单点登录。  
 * 属性声明：声明某个 Subject 所具有的属性。  
 * 授权决策声明：声明某个资源的权限，即一个用户在资源 R 上具有给定的 E 权限而能够执行 A 操作。  
+
+###  注意的点：  
+1. 联邦认证  
+[参考资料](https://www.ibm.com/developerworks/cn/websphere/library/techarticles/1111_luol_sso/1111_luol_sso.html)  
+[参考资料 SAML2.0 规范](http://saml.xml.org/saml-specifications)  
