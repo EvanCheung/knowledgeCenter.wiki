@@ -1,5 +1,5 @@
 ##SAML2.0  
-SAML2.0 主要包括身份认证，资源授权  
+SAML(Security Assertion Markup Language)2.0 主要包括身份认证，资源授权  
 数据封装使用标准的xml，包括一系列的断言  
 属性申明()   
 
