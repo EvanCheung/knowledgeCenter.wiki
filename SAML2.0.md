@@ -11,3 +11,10 @@ SAML2.0 主要包括身份认证，资源授权
 1. 联邦认证  
 [参考资料](https://www.ibm.com/developerworks/cn/websphere/library/techarticles/1111_luol_sso/1111_luol_sso.html)  
 [参考资料 SAML2.0 规范](http://saml.xml.org/saml-specifications)  
+
+
+SAML2.0 规范定义了一套标准的xml(xsd)  
+其内容包含了断言，条件，授权等等   
+xml作为数据载体，可使用各种技术进行封装(package)  
+数据传递可使用任何技术http,https,webservice   
+个人认为关键是
