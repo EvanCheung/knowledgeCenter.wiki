@@ -13,4 +13,4 @@ https://tools.ietf.org/html/rfc6749
 Spring + OAuth2.0 的文档 https://blog.csdn.net/baidu_31405631/article/details/80927679  
 
 
-APPKey + SecretKey 还是会因为参数不变造成可能的重放攻击（不停的使用相同的参数发送请求），此时加入有timestamp特性的随机数，在指定的时间内记录所有的随机数，超过的相同的随机数废弃掉。  
+APPKey + SecretKey 还是会因为参数不变造成可能的重放攻击（不停的使用相同的参数发送请求），此时加入有timestamp特性的随机数，在指定的时间内记录所有的随机数，超时的相同的随机数废弃掉。  
